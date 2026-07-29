@@ -1,4 +1,4 @@
-# FreshCart — Online Grocery Delivery System
+# FreshCart — Online Grocery Delivery System 
 
 Full-stack grocery delivery web app.
 **Frontend:** HTML, CSS, JavaScript (vanilla, no framework)
