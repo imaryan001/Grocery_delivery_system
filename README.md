@@ -3,7 +3,7 @@
 Full-stack grocery delivery web app.
 **Frontend:** HTML, CSS, JavaScript (vanilla, no framework)
 **Backend:** Node.js, Express.js
-**Database:** MongoDB (Mongoose)
+**Database:** MongoDB (Mongoose) 
 
 This follows the same 13-step build plan as the sticky-note roadmap, adapted from PHP/MySQL to the MERN-style stack (Node/Express/MongoDB) you use.
 
